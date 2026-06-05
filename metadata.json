@@ -1,0 +1,6 @@
+{
+  "name": "CIVITA",
+  "description": "Agente Pedagógico Inteligente especializado en Ciencias Sociales para grado octavo de Colombia. Aplica diálogos socráticos y de andamiaje para fomentar el pensamiento crítico e histórico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
